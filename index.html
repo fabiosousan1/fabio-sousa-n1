@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fábio Sousa N1 | Criativo Magnético</title>
+<meta name="description" content="Seu Instagram precisa trazer cliente, não só seguidor. Criativo Magnético: Instagram profissional, conteúdo com função, conversa no Direct e WhatsApp, métrica e placar de 7 dias.">
+<style>
+:root{--bg:#0a0d1a;--bg2:#11172e;--purple:#341a63;--purple2:#55299e;--gold:#d4a437;--gold2:#f0c75e;--text:#f6f3ec;--muted:#cbc5da;--card:#161d38;--line:rgba(212,164,55,.38);--wa:#25d366}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:linear-gradient(180deg,var(--bg),var(--bg2) 42%,var(--bg));color:var(--text);line-height:1.55;padding-bottom:82px}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:20;background:rgba(10,13,26,.94);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 0}
+.logo{font-weight:950;font-size:1.05rem;white-space:nowrap}.logo span{color:var(--gold2)}
+.nav nav{display:flex;gap:18px;color:var(--muted);font-weight:650}
+.btn{display:inline-block;background:linear-gradient(135deg,var(--gold2),var(--gold));color:#1a1405;font-weight:950;padding:15px 24px;border-radius:14px;text-align:center;box-shadow:0 10px 28px rgba(212,164,55,.22)}
+.btn-wa{background:var(--wa);color:#062b16;box-shadow:none}
+.btn-small{padding:11px 18px}
+section{padding:62px 0}
+.hero{padding:54px 0 42px}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:36px;align-items:center}
+.eyebrow,.kicker{color:var(--gold2);font-weight:850;letter-spacing:.14em;text-transform:uppercase;font-size:.78rem;margin-bottom:12px}
+h1{font-size:clamp(2.25rem,6vw,4.25rem);line-height:1.03;font-weight:950;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--gold2)}
+h2{font-size:clamp(1.75rem,4vw,2.65rem);line-height:1.12;margin-bottom:14px;letter-spacing:-.015em}
+h3{margin-bottom:8px;font-size:1.08rem}
+.lead{color:var(--muted);font-size:1.14rem;margin:20px 0 26px;max-width:650px}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:18px}
+.proof{color:var(--muted);border-left:3px solid var(--gold);padding-left:14px;max-width:640px}
+.proof strong{color:var(--text)}
+.photo-card{background:linear-gradient(160deg,var(--purple),var(--card));border:1px solid var(--line);border-radius:28px;padding:22px;text-align:center}
+.photo-card img{width:min(330px,82vw);aspect-ratio:1;object-fit:cover;border-radius:24px;border:3px solid var(--gold);display:block;margin:0 auto 16px}
+.photo-card p{color:var(--muted)}
+.clarity{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 12px;text-align:center;font-weight:800}
+.chip span{display:block;color:var(--gold2);font-size:1.35rem;margin-bottom:4px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+.card{background:var(--card);border:1px solid rgba(255,255,255,.09);border-radius:20px;padding:24px}
+.card p,.card li{color:var(--muted)}
+.card ul{padding-left:20px}
+.num{width:42px;height:42px;border-radius:50%;background:var(--purple2);border:1px solid var(--gold);display:grid;place-items:center;font-weight:950;color:var(--gold2);margin-bottom:14px}
+.stack{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
+.stack-item{display:flex;gap:16px;background:var(--card);border:1px solid rgba(255,255,255,.09);border-radius:18px;padding:20px}
+.stack-item .num{flex:0 0 42px;margin:0}
+.stack-item p{color:var(--muted)}
+.tag{display:inline-block;color:var(--gold2);border:1px solid var(--line);border-radius:999px;padding:3px 10px;font-size:.78rem;font-weight:800;margin-bottom:8px}
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-top:28px}
+.flow .card{padding:20px;text-align:center}
+.flow .arrow{color:var(--gold2);font-size:1.5rem;font-weight:950}
+.recap{background:linear-gradient(150deg,var(--purple),#17102e);border:1px solid var(--gold);border-radius:28px;padding:36px}
+.recap-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:30px;align-items:center}
+.recap ul{padding-left:20px;color:var(--muted)}
+.recap li{margin:7px 0}
+.price-box{text-align:center}
+.price-old{color:var(--muted);text-decoration:line-through;font-size:1.1rem}
+.price{font-size:clamp(2.8rem,8vw,4.8rem);font-weight:950;color:var(--gold2);line-height:1;margin:8px 0}
+.price-box p{color:var(--muted);margin-bottom:20px}
+.guarantee{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center}
+.shield{width:74px;height:74px;border-radius:50%;border:2px solid var(--gold);display:grid;place-items:center;color:var(--gold2);font-weight:950;font-size:1.4rem;background:var(--purple)}
+details{background:var(--card);border:1px solid rgba(255,255,255,.07);border-radius:16px;padding:18px 20px;margin-top:12px}
+summary{font-weight:900;cursor:pointer}
+details p{color:var(--muted);margin-top:10px}
+.center{text-align:center}.center .lead{margin-left:auto;margin-right:auto}
+footer{border-top:1px solid var(--line);padding:34px 0 46px;color:var(--muted)}
+footer a{color:var(--gold2)}
+.sticky-cta{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:none}
+.sticky-cta a{display:block}
+@media(max-width:900px){.clarity{grid-template-columns:repeat(2,1fr)}.flow{grid-template-columns:1fr 1fr}}
+@media(max-width:820px){
+  .hero-grid,.grid,.grid2,.stack,.recap-grid{grid-template-columns:1fr}
+  .nav nav{display:none}
+  .sticky-cta{display:block}
+  section{padding:46px 0}
+  .cta-row .btn{width:100%}
+  .recap{padding:26px 20px}
+  .guarantee{grid-template-columns:1fr;text-align:center;justify-items:center}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#inicio">Fábio Sousa <span>N1</span></a>
+    <nav><a href="#entregas">O que recebe</a><a href="#metodo">Método</a><a href="#oferta">Oferta</a><a href="#faq">FAQ</a></nav>
+    <a class="btn btn-wa btn-small" href="https://wa.me/5512997822969">WhatsApp</a>
+  </div>
+</header>
+
+<main id="inicio">
+  <!-- 1. Hero: dor, resultado e prova curta -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Criativo Magnético</p>
+        <h1>Seu Instagram precisa trazer <em>cliente</em>, não só seguidor.</h1>
+        <p class="lead">Eu sou Fábio Sousa N1. No Criativo Magnético, você organiza um Instagram profissional, cria conteúdo com função e transforma atenção em conversa no Direct e WhatsApp, com métrica e placar de 7 dias.</p>
+        <div class="cta-row">
+          <a class="btn" href="https://criativomagneticon1.com.br">Quero entrar no Criativo Magnético</a>
+          <a class="btn btn-wa" href="https://wa.me/5512997822969">Falar comigo no WhatsApp</a>
+        </div>
+        <p class="proof"><strong>Método em 8 passos</strong>, tarefas práticas e checklists, acesso por 1 ano e garantia de 7 dias. De R$ 497 por <strong>R$ 147</strong>.</p>
+      </div>
+      <div class="photo-card">
+        <img src="fabio.svg" alt="Foto real de Fábio Sousa N1">
+        <strong>Fábio Sousa N1</strong>
+        <p>Criador de conteúdo e mentor em negócios, marketing digital, IA, network e vendas.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Barra de clareza -->
+  <section style="padding-top:0">
+    <div class="wrap clarity">
+      <div class="chip"><span>1</span>Instagram profissional</div>
+      <div class="chip"><span>2</span>Conteúdo com função</div>
+      <div class="chip"><span>3</span>Direct que qualifica</div>
+      <div class="chip"><span>4</span>WhatsApp que fecha</div>
+      <div class="chip"><span>5</span>Placar de 7 dias</div>
+    </div>
+  </section>
+
+  <!-- Dor -->
+  <section>
+    <div class="wrap">
+      <p class="kicker">A dor</p>
+      <h2>Feed bonito, Direct vazio e venda que não vem.</h2>
+      <div class="grid">
+        <article class="card"><h3>Posta e não vende</h3><p>Você produz, recebe curtida e continua sem conversa qualificada. Conteúdo sem função vira esforço sem retorno.</p></article>
+        <article class="card"><h3>Seguidor que não vira cliente</h3><p>Audiência sem oferta clara, sem próximo passo e sem funil é número vazio. Cliente nasce de conversa, não de curtida.</p></article>
+        <article class="card"><h3>IA dá ideia, não monta sistema</h3><p>A ferramenta ajuda no rascunho. Quem vende é produto pronto, canal certo, prova, conversa e decisão por métrica.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mecanismo -->
+  <section id="metodo">
+    <div class="wrap">
+      <p class="kicker">O mecanismo</p>
+      <h2>Lead para o contato: três papéis trabalhando juntos.</h2>
+      <p class="lead">Não é curso para ganhar seguidor. É sistema para trazer lead para o contato, com base de social media da empresa, social selling e growth marketing na mesma trilha.</p>
+      <div class="grid">
+        <article class="card"><span class="tag">Social media</span><h3>Instagram profissional que atrai</h3><p>Perfil espetacular para atrair cliente e criar autoridade, com oferta, prova e próximo passo claros.</p></article>
+        <article class="card"><span class="tag">Social selling</span><h3>Conversa que qualifica e vende</h3><p>Palavra-chave, Direct e WhatsApp com permissão, follow-up e fechamento sem pressão.</p></article>
+        <article class="card"><span class="tag">Growth marketing</span><h3>Teste, placar e decisão</h3><p>Validação de 7 dias medindo conversa, pedido de link e venda. Repetir, ajustar ou descartar.</p></article>
+      </div>
+      <div class="cta-row" style="margin-top:28px">
+        <a class="btn" href="https://criativomagneticon1.com.br">Quero entrar no Criativo Magnético</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Entregas empilhadas antes do preço -->
+  <section id="entregas">
+    <div class="wrap">
+      <p class="kicker">O que você recebe</p>
+      <h2>Não é uma aula solta. É o sistema inteiro, item por item.</h2>
+      <p class="lead">Cada entrega tem uma função comercial. Você sai com empresa organizada, conteúdo com papel definido e funil para transformar atenção em contato.</p>
+      <div class="stack">
+        <article class="stack-item"><div class="num">1</div><div><h3>Empresa, oferta e conta de R$ 10 mil</h3><p>A conta pelo seu ticket, sem promessa: produto de R$ 1.000 pede 10 vendas, R$ 500 pede 20, R$ 250 pede 40, R$ 147 pede 68. Produto pronto antes do canal.</p></div></article>
+        <article class="stack-item"><div class="num">2</div><div><h3>Base de social media da empresa</h3><p>Estruturar a empresa no Instagram e nas redes: comportamento profissional, reputação e perfil que atrai cliente.</p></div></article>
+        <article class="stack-item"><div class="num">3</div><div><h3>Tema e formato que vendem</h3><p>Assunto que o público procura, ligado à sua oferta, no formato certo para cada objetivo.</p></div></article>
+        <article class="stack-item"><div class="num">4</div><div><h3>Roteiro Magnético e gravação simples</h3><p>Gancho de 3 segundos, ensino no meio e chamada que abre conversa. Gravar com o celular, em lote.</p></div></article>
+        <article class="stack-item"><div class="num">5</div><div><h3>Edição Magnética</h3><p>Corte, legenda e ritmo para segurar atenção sem produção complicada.</p></div></article>
+        <article class="stack-item"><div class="num">6</div><div><h3>Carrossel Magnético completo</h3><p>Capa chamativa, contexto, checklist, caso, autoridade e chamada para comentar a palavra-chave.</p></div></article>
+        <article class="stack-item"><div class="num">7</div><div><h3>Stories que abrem conversa</h3><p>Sequência diária com enquete, prova, oferta e um chamado por dia para o Direct.</p></div></article>
+        <article class="stack-item"><div class="num">8</div><div><h3>Funil MAGNÉTICO: Direct e WhatsApp</h3><p>Comentário com a palavra-chave vira Direct, qualificação e conversa no WhatsApp com permissão.</p></div></article>
+        <article class="stack-item"><div class="num">9</div><div><h3>Social selling e follow-up</h3><p>Como responder, qualificar, provar e acompanhar sem pressão e sem perder o contato.</p></div></article>
+        <article class="stack-item"><div class="num">10</div><div><h3>Validação de 7 dias e decisão por métrica</h3><p>Placar de conversa, pedido de link e venda para decidir com número, não com achismo.</p></div></article>
+        <article class="stack-item"><div class="num">11</div><div><h3>Checklists e tarefas práticas</h3><p>Cada módulo com checklist e tarefa para executar na sua empresa, não só assistir.</p></div></article>
+        <article class="stack-item"><div class="num">12</div><div><h3>Acesso por 1 ano e garantia de 7 dias</h3><p>Tempo para aplicar no seu ritmo, com garantia conforme as condições da página oficial.</p></div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formatos por função -->
+  <section>
+    <div class="wrap">
+      <p class="kicker">Cada formato com uma função</p>
+      <h2>Nada de conteúdo aleatório. Cada peça move a pessoa um passo.</h2>
+      <div class="flow">
+        <article class="card"><div class="arrow">Reel</div><p>Atrai atenção de quem ainda não te conhece.</p></article>
+        <article class="card"><div class="arrow">Carrossel</div><p>Prova, ensina e gera salvamento.</p></article>
+        <article class="card"><div class="arrow">Stories</div><p>Conversa todo dia e aquece para a oferta.</p></article>
+        <article class="card"><div class="arrow">Direct</div><p>Qualifica quem levantou a mão.</p></article>
+        <article class="card"><div class="arrow">WhatsApp</div><p>Fecha a venda com contato e permissão.</p></article>
+      </div>
+      <div class="cta-row" style="margin-top:28px">
+        <a class="btn" href="https://criativomagneticon1.com.br">Quero entrar no Criativo Magnético</a>
+        <a class="btn btn-wa" href="https://wa.me/5512997822969">Falar comigo no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Para quem é / não é -->
+  <section>
+    <div class="wrap grid2" style="margin-top:0">
+      <article class="card">
+        <p class="kicker">Para quem é</p>
+        <h3>Empresário e criador que quer cliente</h3>
+        <ul>
+          <li>Tem produto ou serviço e precisa de conversa qualificada</li>
+          <li>Posta ou quer postar com função comercial</li>
+          <li>Quer Instagram profissional, funil e métrica simples</li>
+          <li>Topa executar, medir em 7 dias e ajustar</li>
+        </ul>
+      </article>
+      <article class="card">
+        <p class="kicker">Para quem não é</p>
+        <h3>Quem busca atalho sem executar</h3>
+        <ul>
+          <li>Quer só seguidor vazio, sem oferta</li>
+          <li>Busca dinheiro rápido sem produto e sem trabalho</li>
+          <li>Não quer conversar com cliente no Direct e WhatsApp</li>
+          <li>Espera fórmula mágica em vez de sistema e execução</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- Quem é + prova honesta -->
+  <section>
+    <div class="wrap grid2" style="margin-top:0">
+      <article class="card">
+        <p class="kicker">Quem é</p>
+        <h2>Fábio Sousa N1</h2>
+        <p>Criador de conteúdo e mentor. Ajuda empresários e criadores em negócios, marketing digital, IA, network e vendas. Criador do Criativo Magnético e rosto da KF3 Mundo Digital.</p>
+      </article>
+      <article class="card">
+        <p class="kicker">Prova honesta</p>
+        <h2>Sem inventar resultado</h2>
+        <p>Método em 8 passos, estrutura de curso com tarefas e checklists, garantia de 7 dias e página oficial do produto. A prova que importa é a sua primeira conversa qualificada e o placar de 7 dias.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Recap da oferta + preço -->
+  <section id="oferta">
+    <div class="wrap">
+      <div class="recap">
+        <div class="recap-grid">
+          <div>
+            <p class="kicker">Recap da oferta</p>
+            <h2>Tudo isso dentro do Criativo Magnético</h2>
+            <ul>
+              <li>Empresa, oferta e conta de R$ 10 mil pelo ticket</li>
+              <li>Base de social media e Instagram profissional</li>
+              <li>Tema, formato, roteiro, gravação e edição</li>
+              <li>Carrossel completo e Stories que abrem conversa</li>
+              <li>Funil MAGNÉTICO, Direct, WhatsApp e follow-up</li>
+              <li>Validação de 7 dias com placar e decisão por métrica</li>
+              <li>Checklists e tarefas práticas por módulo</li>
+              <li>Acesso por 1 ano e garantia de 7 dias</li>
+            </ul>
+            <p style="color:var(--muted);margin-top:14px">Mentoria é o próximo passo depois da primeira prova, em conversa. Sem preço público inventado.</p>
+          </div>
+          <div class="price-box">
+            <p class="price-old">De R$ 497</p>
+            <p class="price">R$ 147</p>
+            <p>Acesso por 1 ano, garantia de 7 dias e sistema completo para transformar conteúdo em lead para o contato.</p>
+            <div class="cta-row" style="justify-content:center">
+              <a class="btn" href="https://criativomagneticon1.com.br">Quero entrar no Criativo Magnético</a>
+              <a class="btn btn-wa" href="https://wa.me/5512997822969">Tirar dúvida no WhatsApp</a>
+            </div>
+            <p class="proof" style="text-align:left">Método em 8 passos, tarefas e checklists ao lado do botão. Sem promessa de seguidor todo dia nem de faturamento garantido.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Garantia -->
+  <section style="padding-top:0">
+    <div class="wrap card guarantee">
+      <div class="shield">7d</div>
+      <div>
+        <h3>Garantia de 7 dias</h3>
+        <p>Entre, veja a estrutura, comece a aplicar. Se não fizer sentido para o seu negócio, a garantia segue as condições apresentadas na página oficial da compra.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <p class="kicker">FAQ</p>
+      <h2>Perguntas frequentes</h2>
+      <details><summary>Serve para quem tem pouco tempo?</summary><p>Sim. O método trabalha com lote, formato simples e rotina de uma pessoa só. Você grava em bloco, posta com função e mede conversa.</p></details>
+      <details><summary>Tenho vergonha de aparecer. Funciona?</summary><p>Aparecer ajuda a criar confiança, mas o curso também organiza perfil, carrossel, Stories e atendimento para a empresa se comportar como profissional nas redes.</p></details>
+      <details><summary>Tenho poucos seguidores. Preciso crescer antes?</summary><p>Não. O sistema começa pela oferta e pela conversa com quem já te segue. Seguidor é consequência; cliente vem de lead no contato.</p></details>
+      <details><summary>Já uso IA gratuita. Por que pagar?</summary><p>IA dá ideia e rascunho. O método monta produto, canal, funil, métrica e decisão para transformar conteúdo em lead e venda. A IA faz. O método vende.</p></details>
+      <details><summary>Serve para negócio local?</summary><p>Serve. Instagram profissional, conteúdo com função, Direct e WhatsApp funcionam para empresa local que precisa de conversa e pedido, não só de alcance.</p></details>
+      <details><summary>Preciso de anúncio para começar?</summary><p>Não. Primeiro valida no orgânico com conversa e pedido de link. Anúncio entra depois, no criativo vencedor, com teto de perda definido.</p></details>
+      <details><summary>Como funciona a palavra-chave MAGNÉTICO?</summary><p>Você chama para comentar MAGNÉTICO, a conversa abre no Direct, qualifica e segue para o WhatsApp com permissão. É o funil que o curso ensina a montar.</p></details>
+      <details><summary>Como acesso e qual a garantia?</summary><p>Acesso por 1 ano após a compra na página oficial criativomagneticon1.com.br. Garantia de 7 dias conforme as condições da oferta.</p></details>
+      <details><summary>E a mentoria?</summary><p>Mentoria é o próximo passo depois da primeira prova dentro do curso, em conversa pelo WhatsApp. Não há preço público nesta página.</p></details>
+    </div>
+  </section>
+
+  <!-- Fechamento -->
+  <section>
+    <div class="wrap center">
+      <p class="kicker">Fechamento</p>
+      <h2>Você não posta para aparecer.<br>Você posta para mover conversa, pedido de link e venda.</h2>
+      <p class="lead">Imagine seu Instagram profissional, conteúdo com função e placar semanal mostrando conversa qualificada. Sem promessa mágica: sistema, execução e métrica.</p>
+      <div class="cta-row" style="justify-content:center">
+        <a class="btn" href="https://criativomagneticon1.com.br">Quero entrar no Criativo Magnético</a>
+        <a class="btn btn-wa" href="https://wa.me/5512997822969">Falar comigo no WhatsApp</a>
+      </div>
+      <p class="proof" style="margin:0 auto;text-align:left">De R$ 497 por <strong>R$ 147</strong>, acesso por 1 ano e garantia de 7 dias. Comenta <strong>MAGNÉTICO</strong> no conteúdo para começar a conversa.</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Fábio Sousa N1</strong> · Criativo Magnético · KF3 Mundo Digital</p>
+    <p>Suporte e dúvidas pelo WhatsApp <a href="https://wa.me/5512997822969">wa.me/5512997822969</a>. Pagamento, acesso e reembolso conforme a página oficial <a href="https://criativomagneticon1.com.br">criativomagneticon1.com.br</a>, com garantia de 7 dias e acesso por 1 ano.</p>
+    <p>Termos e privacidade da compra seguem as condições apresentadas no checkout oficial. Resultados dependem de oferta, ticket, execução e conversa comercial.</p>
+  </div>
+</footer>
+
+<div class="sticky-cta"><a class="btn" href="https://criativomagneticon1.com.br">Quero entrar por R$ 147</a></div>
+</body>
+</html>
